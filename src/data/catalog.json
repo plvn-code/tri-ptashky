@@ -1,0 +1,4263 @@
+{
+ "products": [
+  {
+   "slug": "puff-sleeve-lace-ball",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Мереживна сукня з рукавами-буфами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Пишна сукня з мереживним корсетом і обʼємними рукавами-буфами — справжній образ принцеси."
+   },
+   "details": [
+    {
+     "ru": "Корсет із мереживом"
+    },
+    {
+     "ru": "Обʼємні рукави-буфи"
+    },
+    {
+     "ru": "Пишна спідниця з блиском"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DdBgTbzsdzu_f0",
+      "DdBgTbzsdzu_f2",
+      "DdBgTbzsdzu_f6",
+      "DdBgTbzsdzu_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdBgTbzsdzu_f0",
+    "DdBgTbzsdzu_f2",
+    "DdBgTbzsdzu_f6",
+    "DdBgTbzsdzu_f8"
+   ],
+   "source": "DdBgTbzsdzu",
+   "date": "2026-09-08",
+   "isNew": true
+  },
+  {
+   "slug": "beaded-sleeves-satin",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня з розшитим ліфом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Гладкий атлас спідниці і ліф із довгими рукавами, розшитий бісером, — стримано й розкішно водночас."
+   },
+   "details": [
+    {
+     "ru": "Ліф і рукави розшиті бісером"
+    },
+    {
+     "ru": "Атласна спідниця зі шлейфом"
+    },
+    {
+     "ru": "Закрита спина на ґудзиках"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "Dc_ICbiMYT2_f3",
+      "Dc_ICbiMYT2_f0",
+      "Dc_ICbiMYT2_f4",
+      "Dc_ICbiMYT2_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc_ICbiMYT2_f3",
+    "Dc_ICbiMYT2_f0",
+    "Dc_ICbiMYT2_f4",
+    "Dc_ICbiMYT2_f8"
+   ],
+   "source": "Dc_ICbiMYT2",
+   "date": "2026-09-07",
+   "isNew": true
+  },
+  {
+   "slug": "v-neck-tulle-ball",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Сукня з V-вирізом і фатином"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживний ліф на тонких бретелях, глибокий V-виріз і легка фатинова спідниця."
+   },
+   "details": [
+    {
+     "ru": "Мереживний ліф на бретелях"
+    },
+    {
+     "ru": "Фатинова пишна спідниця"
+    },
+    {
+     "ru": "Шлейф"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "Db5iKY3spXf_f2",
+      "Db5iKY3spXf_f0",
+      "Db5iKY3spXf_f5",
+      "Db5iKY3spXf_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Db5iKY3spXf_f2",
+    "Db5iKY3spXf_f0",
+    "Db5iKY3spXf_f5",
+    "Db5iKY3spXf_f8"
+   ],
+   "source": "Db5iKY3spXf",
+   "date": "2026-08-11",
+   "isNew": false
+  },
+  {
+   "slug": "lace-ball-sleeves",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Пишна мереживна сукня з рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживо по всій сукні, вирізи-«сердечко» і прозорі мереживні рукави."
+   },
+   "details": [
+    {
+     "ru": "Мереживо по всій довжині"
+    },
+    {
+     "ru": "Знімні мереживні рукави"
+    },
+    {
+     "ru": "Виріз «сердечко»"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "Db23Gvdsizg_f1",
+      "Db23Gvdsizg_f0",
+      "Db23Gvdsizg_f3",
+      "Db23Gvdsizg_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Db23Gvdsizg_f1",
+    "Db23Gvdsizg_f0",
+    "Db23Gvdsizg_f3",
+    "Db23Gvdsizg_f8"
+   ],
+   "source": "Db23Gvdsizg",
+   "date": "2026-08-10",
+   "isNew": false
+  },
+  {
+   "slug": "organza-cross-shoulders",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Сукня з драпованими плечима"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мʼяка органза, драпування навхрест і відкриті плечі — легкий, повітряний силует."
+   },
+   "details": [
+    {
+     "ru": "Драпування навхрест"
+    },
+    {
+     "ru": "Відкриті плечі"
+    },
+    {
+     "ru": "Пишна спідниця з органзи"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DbvKp7_M_MQ_f3",
+      "DbvKp7_M_MQ_f0",
+      "DbvKp7_M_MQ_f5",
+      "DbvKp7_M_MQ_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DbvKp7_M_MQ_f3",
+    "DbvKp7_M_MQ_f0",
+    "DbvKp7_M_MQ_f5",
+    "DbvKp7_M_MQ_f6"
+   ],
+   "source": "DbvKp7_M_MQ",
+   "date": "2026-08-07",
+   "isNew": false
+  },
+  {
+   "slug": "lace-ball-gloves",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Мереживна сукня з рукавичками"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Корсет і спідниця з мережива, а мереживні рукавички-рукави завершують образ."
+   },
+   "details": [
+    {
+     "ru": "Корсет із мереживом"
+    },
+    {
+     "ru": "Мереживні рукави-рукавички"
+    },
+    {
+     "ru": "Пишна спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DbstMFms4BH_f1",
+      "DbstMFms4BH_f2",
+      "DbstMFms4BH_f3",
+      "DbstMFms4BH_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DbstMFms4BH_f1",
+    "DbstMFms4BH_f2",
+    "DbstMFms4BH_f3",
+    "DbstMFms4BH_f7"
+   ],
+   "source": "DbstMFms4BH",
+   "date": "2026-08-06",
+   "isNew": false
+  },
+  {
+   "slug": "beaded-off-shoulder-tulle",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Сукня з розшитими спущеними рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Ліф і спущені рукави, розшиті перлинками, та невагома фатинова спідниця."
+   },
+   "details": [
+    {
+     "ru": "Ліф розшитий перлинками"
+    },
+    {
+     "ru": "Спущені рукави"
+    },
+    {
+     "ru": "Фатинова спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DbauNLSs8m-_f2",
+      "DbauNLSs8m-_f0",
+      "DbauNLSs8m-_f5",
+      "DbauNLSs8m-_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DbauNLSs8m-_f2",
+    "DbauNLSs8m-_f0",
+    "DbauNLSs8m-_f5",
+    "DbauNLSs8m-_f8"
+   ],
+   "source": "DbauNLSs8m-",
+   "date": "2026-07-30",
+   "isNew": false
+  },
+  {
+   "slug": "satin-ruffle",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Атласна сукня з воланом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Скульптурний волан на лінії плечей і щільний атлас — сукня для сміливих і елегантних."
+   },
+   "details": [
+    {
+     "ru": "Волан по лінії декольте"
+    },
+    {
+     "ru": "Щільний атлас"
+    },
+    {
+     "ru": "Шлейф"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DbIeb0RMbyg_f2",
+      "DbIeb0RMbyg_f3",
+      "DbIeb0RMbyg_f4",
+      "DbIeb0RMbyg_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DbIeb0RMbyg_f2",
+    "DbIeb0RMbyg_f3",
+    "DbIeb0RMbyg_f4",
+    "DbIeb0RMbyg_f8"
+   ],
+   "source": "DbIeb0RMbyg",
+   "date": "2026-07-23",
+   "isNew": false
+  },
+  {
+   "slug": "corset-gloves-satin",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Атласна сукня з мереживним корсетом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Відкритий мереживний корсет, мереживні рукавички та пишна атласна спідниця."
+   },
+   "details": [
+    {
+     "ru": "Корсет із мереживом"
+    },
+    {
+     "ru": "Мереживні рукавички"
+    },
+    {
+     "ru": "Атласна спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DbDrCTbMm68_f4",
+      "DbDrCTbMm68_f0",
+      "DbDrCTbMm68_f6",
+      "DbDrCTbMm68_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DbDrCTbMm68_f4",
+    "DbDrCTbMm68_f0",
+    "DbDrCTbMm68_f6",
+    "DbDrCTbMm68_f9"
+   ],
+   "source": "DbDrCTbMm68",
+   "date": "2026-07-21",
+   "isNew": false
+  },
+  {
+   "slug": "corset-puff-tulle",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Сукня з корсетом і рукавами-ліхтариками"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Корсет з обʼємними квітами, прозорі рукави-ліхтарики і хмарка фатину."
+   },
+   "details": [
+    {
+     "ru": "Корсет з декором"
+    },
+    {
+     "ru": "Прозорі рукави-ліхтарики"
+    },
+    {
+     "ru": "Багатошаровий фатин"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DbBTRCgsHPz_f0",
+      "DbBTRCgsHPz_f3",
+      "DbBTRCgsHPz_f5",
+      "DbBTRCgsHPz_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DbBTRCgsHPz_f0",
+    "DbBTRCgsHPz_f3",
+    "DbBTRCgsHPz_f5",
+    "DbBTRCgsHPz_f7"
+   ],
+   "source": "DbBTRCgsHPz",
+   "date": "2026-07-20",
+   "isNew": false
+  },
+  {
+   "slug": "satin-bow-slit",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Спущені плечі з драпуванням, глибокий розріз і атласна спідниця з об’ємом."
+   },
+   "details": [
+    {
+     "ru": "Драпування на плечах"
+    },
+    {
+     "ru": "Розріз"
+    },
+    {
+     "ru": "Атлас"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "Da4-y3DM0sy_f3",
+      "Da4-y3DM0sy_f1",
+      "Da4-y3DM0sy_f5",
+      "Da4-y3DM0sy_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Da4-y3DM0sy_f3",
+    "Da4-y3DM0sy_f1",
+    "Da4-y3DM0sy_f5",
+    "Da4-y3DM0sy_f8"
+   ],
+   "source": "Da4-y3DM0sy",
+   "date": "2026-07-17",
+   "isNew": false
+  },
+  {
+   "slug": "high-neck-lace-satin",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Атласна сукня з мереживним болеро"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Гладкий атласний корсет і мереживне болеро з високим коміром та довгими рукавами."
+   },
+   "details": [
+    {
+     "ru": "Мереживне болеро з коміром"
+    },
+    {
+     "ru": "Атласний корсет"
+    },
+    {
+     "ru": "Пишна спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DacxreDMFmA_f3",
+      "DacxreDMFmA_f0",
+      "DacxreDMFmA_f6",
+      "DacxreDMFmA_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DacxreDMFmA_f3",
+    "DacxreDMFmA_f0",
+    "DacxreDMFmA_f6",
+    "DacxreDMFmA_f8"
+   ],
+   "source": "DacxreDMFmA",
+   "date": "2026-07-06",
+   "isNew": false
+  },
+  {
+   "slug": "organza-draped",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Сукня з органзи з драпуванням"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Органза, мʼяке драпування на ліфі і спущені плечі — ніжна класика."
+   },
+   "details": [
+    {
+     "ru": "Органза"
+    },
+    {
+     "ru": "Драпування на ліфі"
+    },
+    {
+     "ru": "Спущені плечі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DRuC7tnDKtX_f2",
+      "DRuC7tnDKtX_f0",
+      "DRuC7tnDKtX_f5",
+      "DRuC7tnDKtX_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DRuC7tnDKtX_f2",
+    "DRuC7tnDKtX_f0",
+    "DRuC7tnDKtX_f5",
+    "DRuC7tnDKtX_f8"
+   ],
+   "source": "DRuC7tnDKtX",
+   "date": "2025-12-01",
+   "isNew": false
+  },
+  {
+   "slug": "satin-off-shoulder",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня зі спущеними плечима"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Лаконічний атлас, відкриті плечі й рівна посадка — для мінімалістичного весілля."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Спущені плечі"
+    },
+    {
+     "ru": "Шлейф"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DQHRZIfDASO_f3",
+      "DQHRZIfDASO_f5",
+      "DQHRZIfDASO_f8",
+      "DQHRZIfDASO_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DQHRZIfDASO_f3",
+    "DQHRZIfDASO_f5",
+    "DQHRZIfDASO_f8",
+    "DQHRZIfDASO_f9"
+   ],
+   "source": "DQHRZIfDASO",
+   "date": "2025-10-22",
+   "isNew": false
+  },
+  {
+   "slug": "satin-puff-square",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Атласна сукня з рукавами-буфами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Квадратний виріз, обʼємні рукави-буфи і пишна атласна спідниця зі шлейфом."
+   },
+   "details": [
+    {
+     "ru": "Квадратний виріз"
+    },
+    {
+     "ru": "Рукави-буфи"
+    },
+    {
+     "ru": "Атласна спідниця зі шлейфом"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DPyrPaxjPoc_f3",
+      "DPyrPaxjPoc_f2",
+      "DPyrPaxjPoc_f5",
+      "DPyrPaxjPoc_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DPyrPaxjPoc_f3",
+    "DPyrPaxjPoc_f2",
+    "DPyrPaxjPoc_f5",
+    "DPyrPaxjPoc_f7"
+   ],
+   "source": "DPyrPaxjPoc",
+   "date": "2025-10-14",
+   "isNew": false
+  },
+  {
+   "slug": "satin-cross-drape",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня з драпуванням навхрест"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Обʼємне драпування на плечах і чиста лінія атласної спідниці."
+   },
+   "details": [
+    {
+     "ru": "Драпування навхрест"
+    },
+    {
+     "ru": "Відкриті плечі"
+    },
+    {
+     "ru": "Атлас"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "DPL4EE0jBsp_f2",
+      "DPL4EE0jBsp_f0",
+      "DPL4EE0jBsp_f5",
+      "DPL4EE0jBsp_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DPL4EE0jBsp_f2",
+    "DPL4EE0jBsp_f0",
+    "DPL4EE0jBsp_f5",
+    "DPL4EE0jBsp_f6"
+   ],
+   "source": "DPL4EE0jBsp",
+   "date": "2025-09-29",
+   "isNew": false
+  },
+  {
+   "slug": "satin-v-off-shoulder",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Атласна сукня з V-вирізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Глибокий V-виріз, обʼємні спущені рукави і розкішний атлас — сукня для найщасливішого дня."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "V-виріз"
+    },
+    {
+     "ru": "Спущені рукави"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_067"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_067"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-10-01",
+   "isNew": true
+  },
+  {
+   "slug": "satin-corset-lace-sleeves",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня з розрізом і мереживними рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атласний корсет, мереживні рукави та розріз — образ головної героїні власної казки."
+   },
+   "details": [
+    {
+     "ru": "Атласний корсет"
+    },
+    {
+     "ru": "Мереживні рукави"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_026",
+      "wed_047",
+      "wed_008"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_026",
+    "wed_047",
+    "wed_008"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "satin-pleated-shoulders",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня з драпованими плечима"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Драпований ліф, широкі спущені плечі і струмлива атласна спідниця."
+   },
+   "details": [
+    {
+     "ru": "Драпований ліф"
+    },
+    {
+     "ru": "Спущені плечі"
+    },
+    {
+     "ru": "Атлас"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_018"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_018"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "satin-beaded-straps",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня з розшитими бретелями"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атлас, розшиті бретелі на плечах і розріз — сукня, яку не хочеться знімати."
+   },
+   "details": [
+    {
+     "ru": "Розшиті бретелі"
+    },
+    {
+     "ru": "Розріз"
+    },
+    {
+     "ru": "Атлас"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_072"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_072"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-10-01",
+   "isNew": true
+  },
+  {
+   "slug": "floral-off-shoulder",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Сукня з обʼємними квітами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Тривимірні квіти на ліфі й спідниці та спущені плечі — ніжна і святкова."
+   },
+   "details": [
+    {
+     "ru": "3D-квіти"
+    },
+    {
+     "ru": "Спущені плечі"
+    },
+    {
+     "ru": "Пишна спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_010"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_010"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "pearl-basque",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Атласна сукня з перлинним корсетом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Корсет, розшитий перлинами, з баскою та пишна атласна спідниця."
+   },
+   "details": [
+    {
+     "ru": "Корсет із перлинами"
+    },
+    {
+     "ru": "Баска"
+    },
+    {
+     "ru": "Атлас"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_063"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_063"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-10-01",
+   "isNew": true
+  },
+  {
+   "slug": "lace-sleeves-satin-ball",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Атласна сукня з мереживними рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживний корсет, мереживні рукави і пишна атласна спідниця."
+   },
+   "details": [
+    {
+     "ru": "Мереживний корсет"
+    },
+    {
+     "ru": "Мереживні рукави"
+    },
+    {
+     "ru": "Атлас"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_090",
+      "wed_089"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_090",
+    "wed_089"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-10-01",
+   "isNew": true
+  },
+  {
+   "slug": "tulle-off-shoulder",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Фатинова сукня зі спущеними плечима"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Легкий фатин, спущені плечі і чиста лінія ліфа."
+   },
+   "details": [
+    {
+     "ru": "Фатин"
+    },
+    {
+     "ru": "Спущені плечі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_012"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_012"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "glitter-lace-sleeves",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Мерехтлива сукня з довгими рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Корсет і довгі рукави з мерехтливого мережива та пишна спідниця з розшиттям."
+   },
+   "details": [
+    {
+     "ru": "Мерехтливе мереживо"
+    },
+    {
+     "ru": "Довгі рукави"
+    },
+    {
+     "ru": "Пишна спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_025",
+      "wed_024"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_025",
+    "wed_024"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "pearl-lace-back",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Мереживна сукня з перлинними рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживні рукави, розшиті перлинами, і спинка на ґудзиках."
+   },
+   "details": [
+    {
+     "ru": "Мереживні рукави з перлинами"
+    },
+    {
+     "ru": "Ґудзики на спинці"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_070"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_070"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-10-01",
+   "isNew": true
+  },
+  {
+   "slug": "lace-ball-full",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Мереживна пишна сукня"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживо по всій сукні, корсет і довгі мереживні рукави."
+   },
+   "details": [
+    {
+     "ru": "Мереживо"
+    },
+    {
+     "ru": "Корсет"
+    },
+    {
+     "ru": "Довгі рукави"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_052",
+      "wed_055"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_052",
+    "wed_055"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "organza-slit-off-shoulder",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Сукня з органзи з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Спущені плечі, легка органза і високий розріз."
+   },
+   "details": [
+    {
+     "ru": "Органза"
+    },
+    {
+     "ru": "Спущені плечі"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_086"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_086"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-10-01",
+   "isNew": true
+  },
+  {
+   "slug": "lace-v-slit",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Мереживна сукня з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживний ліф з V-вирізом, прозорі рукави і розріз."
+   },
+   "details": [
+    {
+     "ru": "Мереживо"
+    },
+    {
+     "ru": "Прозорі рукави"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_062"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_062"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "lace-train",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Мереживна сукня зі шлейфом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживна сукня з довгим мереживним шлейфом."
+   },
+   "details": [
+    {
+     "ru": "Мереживо"
+    },
+    {
+     "ru": "Довгий шлейф"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_099",
+      "wed_076"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_099",
+    "wed_076"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-10-01",
+   "isNew": true
+  },
+  {
+   "slug": "high-neck-lace-corset",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Сукня з корсетом і мереживним коміром"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Корсет, мереживне болеро з високим коміром і пишна спідниця."
+   },
+   "details": [
+    {
+     "ru": "Корсет"
+    },
+    {
+     "ru": "Мереживне болеро"
+    },
+    {
+     "ru": "Високий комір"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_102"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_102"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-10-01",
+   "isNew": true
+  },
+  {
+   "slug": "satin-lace-sleeves-train",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня з мереживними рукавами і шлейфом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атлас, мереживні рукави, шнурівка на спинці і довгий шлейф."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Шнурівка"
+    },
+    {
+     "ru": "Шлейф"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_005"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_005"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "corset-v-tulle",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Сукня з корсетом і V-вирізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Корсет з глибоким вирізом, спущені рукави і пишний фатин."
+   },
+   "details": [
+    {
+     "ru": "Корсет"
+    },
+    {
+     "ru": "V-виріз"
+    },
+    {
+     "ru": "Фатин"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_013"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_013"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "organza-draped-ball",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Сукня з органзи зі спущеними плечима"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Драпований ліф і легка органза."
+   },
+   "details": [
+    {
+     "ru": "Органза"
+    },
+    {
+     "ru": "Драпування"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_014"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_014"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "satin-strapless-slit",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня без бретелей з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Пряма лінія декольте, атлас і розріз — мінімалізм із характером."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Без бретелей"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_015"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_015"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "lace-corset-sleeves-tulle",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Сукня з мереживним корсетом і рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживний корсет, довгі мереживні рукави і фатин."
+   },
+   "details": [
+    {
+     "ru": "Мереживний корсет"
+    },
+    {
+     "ru": "Довгі рукави"
+    },
+    {
+     "ru": "Фатин"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_016"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_016"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "satin-off-shoulder-slit",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня зі спущеними плечима і розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атлас, спущені плечі і високий розріз."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Спущені плечі"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_034"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_034"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "lace-bodice-tulle",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Фатинова сукня з мереживним ліфом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживний ліф і невагомий фатин."
+   },
+   "details": [
+    {
+     "ru": "Мереживний ліф"
+    },
+    {
+     "ru": "Фатин"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_035"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_035"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "lace-ball-sleeves-2",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Мереживна сукня з рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживна пишна сукня з довгими рукавами."
+   },
+   "details": [
+    {
+     "ru": "Мереживо"
+    },
+    {
+     "ru": "Довгі рукави"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_039"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_039"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "satin-drape-puff",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Атласна сукня з драпуванням і рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Драпований атласний ліф і прозорі обʼємні рукави."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Драпування"
+    },
+    {
+     "ru": "Обʼємні рукави"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_042"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_042"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "tulle-straps-train",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Фатинова сукня на бретелях зі шлейфом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мерехтливий фатин, бретелі і довгий шлейф."
+   },
+   "details": [
+    {
+     "ru": "Фатин"
+    },
+    {
+     "ru": "Бретелі"
+    },
+    {
+     "ru": "Шлейф"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_049"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_049"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "corset-lace-sleeves-ball",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Сукня з корсетом і мереживними рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Корсет, спущені мереживні рукави і пишний фатин."
+   },
+   "details": [
+    {
+     "ru": "Корсет"
+    },
+    {
+     "ru": "Мереживні рукави"
+    },
+    {
+     "ru": "Фатин"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_053"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_053"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "lace-sheer-sleeves",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Мереживна сукня з прозорими рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживо, корсет і прозорі довгі рукави."
+   },
+   "details": [
+    {
+     "ru": "Мереживо"
+    },
+    {
+     "ru": "Корсет"
+    },
+    {
+     "ru": "Прозорі рукави"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_054"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_054"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "v-lace-long-sleeves",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Сукня з V-вирізом і довгими рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживний ліф із V-вирізом, довгі рукави і легкий фатин."
+   },
+   "details": [
+    {
+     "ru": "V-виріз"
+    },
+    {
+     "ru": "Мереживо"
+    },
+    {
+     "ru": "Довгі рукави"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_096"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_096"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-10-01",
+   "isNew": true
+  },
+  {
+   "slug": "draped-mermaid-slit",
+   "cat": "wedding",
+   "fabric": "mermaid",
+   "name": {
+    "ru": "Атласна сукня-рибка з драпуванням"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атласна сукня по фігурі з драпуванням і високим розрізом."
+   },
+   "details": [
+    {
+     "ru": "Силует «рибка»"
+    },
+    {
+     "ru": "Драпування"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_004"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_004"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "sheer-sleeves-studio",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Сукня з прозорими рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживний ліф з V-вирізом і прозорі обʼємні рукави — легкість і ніжність."
+   },
+   "details": [
+    {
+     "ru": "V-виріз"
+    },
+    {
+     "ru": "Прозорі обʼємні рукави"
+    },
+    {
+     "ru": "Розшитий ліф"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_056"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_056"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "organza-sculpted-studio",
+   "cat": "wedding",
+   "fabric": "ball",
+   "name": {
+    "ru": "Сукня з органзи зі скульптурними плечима"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Обʼємна органза, скульптурні спущені плечі — сучасна класика."
+   },
+   "details": [
+    {
+     "ru": "Органза"
+    },
+    {
+     "ru": "Спущені плечі"
+    },
+    {
+     "ru": "Пишна спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_057"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_057"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "satin-puff-long-studio",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня з довгими рукавами-буфами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атласне драпування, довгі рукави-буфи і розріз."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Довгі рукави-буфи"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_058"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_058"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "chiffon-slit-studio",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Легка сукня з шифону з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мереживний ліф з довгими рукавами і летюча шифонова спідниця з розрізом."
+   },
+   "details": [
+    {
+     "ru": "Мереживний ліф"
+    },
+    {
+     "ru": "Довгі рукави"
+    },
+    {
+     "ru": "Шифон, розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_059"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_059"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "bow-train-slit",
+   "cat": "wedding",
+   "fabric": "aline",
+   "name": {
+    "ru": "Сукня на бретелях з бантом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Тонкі бретелі, великий бант і довгий шлейф — для вечірньої церемонії."
+   },
+   "details": [
+    {
+     "ru": "Тонкі бретелі"
+    },
+    {
+     "ru": "Бант"
+    },
+    {
+     "ru": "Довгий шлейф"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_061",
+      "wed_032"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_061",
+    "wed_032"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "short-satin",
+   "cat": "wedding",
+   "fabric": "midi",
+   "name": {
+    "ru": "Коротка атласна сукня"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Коротка пишна сукня з атласу — для розпису, другого дня чи after-party."
+   },
+   "details": [
+    {
+     "ru": "Довжина міні"
+    },
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Рукави-буфи"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f6f3ec",
+     "photos": [
+      "wed_080"
+     ]
+    }
+   ],
+   "photos": [
+    "wed_080"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-04-01",
+   "isNew": false
+  },
+  {
+   "slug": "black-glitter-tulle-slit",
+   "cat": "evening",
+   "fabric": "aline",
+   "name": {
+    "ru": "Чорна сукня з мерехтливого фатину"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мерехтливий фатин, спущені рукави і розріз — для вечора, коли хочеться сяяти."
+   },
+   "details": [
+    {
+     "ru": "Мерехтливий фатин"
+    },
+    {
+     "ru": "Спущені рукави"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "eve_004",
+      "eve_031"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_004",
+    "eve_031"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "black-satin-off-shoulder",
+   "cat": "evening",
+   "fabric": "ball",
+   "name": {
+    "ru": "Чорна атласна сукня з корсетом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атласний корсет, спущені плечі і пишна спідниця — стримано та ефектно."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Корсет"
+    },
+    {
+     "ru": "Спущені плечі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "eve_005",
+      "eve_051"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_005",
+    "eve_051"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "red-satin-cross",
+   "cat": "evening",
+   "fabric": "aline",
+   "name": {
+    "ru": "Червона атласна сукня"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Насичений червоний атлас, драпування навхрест і відкриті плечі."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Драпування навхрест"
+    },
+    {
+     "ru": "Відкриті плечі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#a3121e",
+     "photos": [
+      "eve_010"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_010"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "red-satin-corset",
+   "cat": "evening",
+   "fabric": "ball",
+   "name": {
+    "ru": "Червона сукня з корсетом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Корсет, спущені рукави і пишна атласна спідниця — образ, який запамʼятають."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Корсет"
+    },
+    {
+     "ru": "Спущені рукави"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#a3121e",
+     "photos": [
+      "eve_040"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_040"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "navy-satin-v",
+   "cat": "evening",
+   "fabric": "ball",
+   "name": {
+    "ru": "Темно-синя сукня з V-вирізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Глибокий V-виріз, обʼємні рукави і насичений синій атлас."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "V-виріз"
+    },
+    {
+     "ru": "Обʼємні рукави"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Темно-синій"
+     },
+     "hex": "#1f2b52",
+     "photos": [
+      "eve_048"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_048"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "black-glitter-off-shoulder",
+   "cat": "evening",
+   "fabric": "aline",
+   "name": {
+    "ru": "Чорна мерехтлива сукня з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мерехтлива тканина, корсет і розріз — для випускного, де ти головна героїня."
+   },
+   "details": [
+    {
+     "ru": "Мерехтлива тканина"
+    },
+    {
+     "ru": "Корсет"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "eve_013",
+      "eve_024"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_013",
+    "eve_024"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "navy-satin-square",
+   "cat": "evening",
+   "fabric": "ball",
+   "name": {
+    "ru": "Темно-синя атласна сукня на бретелях"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Квадратний виріз, бретелі і пишна атласна спідниця."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Квадратний виріз"
+    },
+    {
+     "ru": "Бретелі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Темно-синій"
+     },
+     "hex": "#1f2b52",
+     "photos": [
+      "eve_022"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_022"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "champagne-sequin-slit",
+   "cat": "evening",
+   "fabric": "aline",
+   "name": {
+    "ru": "Сукня кольору шампань з паєтками"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Паєтки, спущені плечі і розріз — сяйво на весь вечір."
+   },
+   "details": [
+    {
+     "ru": "Паєтки"
+    },
+    {
+     "ru": "Спущені плечі"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "champagne",
+     "name": {
+      "ru": "Шампань"
+     },
+     "hex": "#d9c6a5",
+     "photos": [
+      "eve_025"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_025"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "black-glitter-strapless",
+   "cat": "evening",
+   "fabric": "aline",
+   "name": {
+    "ru": "Чорна сукня без бретелей"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Мерехтлива тканина, ліф без бретелей і розріз."
+   },
+   "details": [
+    {
+     "ru": "Мерехтлива тканина"
+    },
+    {
+     "ru": "Без бретелей"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "eve_026"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_026"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "black-mini-pearls",
+   "cat": "evening",
+   "fabric": "midi",
+   "name": {
+    "ru": "Чорна міні-сукня з перлинами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атласна міні з драпуванням і перлинними ланцюжками — для вечірки чи after-party."
+   },
+   "details": [
+    {
+     "ru": "Довжина міні"
+    },
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Перлинні ланцюжки"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "eve_041"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_041"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "champagne-glitter-slit",
+   "cat": "evening",
+   "fabric": "aline",
+   "name": {
+    "ru": "Мерехтлива сукня шампань з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Блискуча тканина, ліф без бретелей і високий розріз."
+   },
+   "details": [
+    {
+     "ru": "Мерехтлива тканина"
+    },
+    {
+     "ru": "Без бретелей"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "champagne",
+     "name": {
+      "ru": "Шампань"
+     },
+     "hex": "#d9c6a5",
+     "photos": [
+      "eve_042"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_042"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "lavender-satin-ball",
+   "cat": "evening",
+   "fabric": "ball",
+   "name": {
+    "ru": "Лавандова атласна сукня"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Сяйний лавандовий атлас, спущені рукави і пишна спідниця."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Спущені рукави"
+    },
+    {
+     "ru": "Пишна спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "lavender",
+     "name": {
+      "ru": "Лаванда"
+     },
+     "hex": "#8d7fb6",
+     "photos": [
+      "eve_043"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_043"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "black-pearl-straps",
+   "cat": "evening",
+   "fabric": "ball",
+   "name": {
+    "ru": "Чорна сукня з перлинним декором"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Оксамитовий ліф без бретелей, перлинний декор і пишна спідниця."
+   },
+   "details": [
+    {
+     "ru": "Ліф без бретелей"
+    },
+    {
+     "ru": "Перлинний декор"
+    },
+    {
+     "ru": "Пишна спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "eve_044"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_044"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "choco-satin-slit",
+   "cat": "evening",
+   "fabric": "mermaid",
+   "name": {
+    "ru": "Шоколадна атласна сукня з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Глибокий шоколадний відтінок, драпований ліф і розріз."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Драпування"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2f25",
+     "photos": [
+      "eve_045"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_045"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "red-satin-strapless",
+   "cat": "evening",
+   "fabric": "ball",
+   "name": {
+    "ru": "Червона атласна сукня без бретелей"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Корсет без бретелей і обʼємна атласна спідниця насиченого червоного кольору."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Корсет"
+    },
+    {
+     "ru": "Пишна спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#a3121e",
+     "photos": [
+      "eve_053"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_053"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "black-satin-beaded-sleeves",
+   "cat": "evening",
+   "fabric": "aline",
+   "name": {
+    "ru": "Чорна атласна сукня з розшитими рукавами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Розшитий ліф, прозорі рукави з візерунком і розріз."
+   },
+   "details": [
+    {
+     "ru": "Розшитий ліф"
+    },
+    {
+     "ru": "Прозорі рукави"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "eve_054"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_054"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "choco-puff-mermaid",
+   "cat": "evening",
+   "fabric": "mermaid",
+   "name": {
+    "ru": "Шоколадна сукня з рукавами-буфами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Силует по фігурі, драпування і обʼємні рукави-буфи."
+   },
+   "details": [
+    {
+     "ru": "Силует по фігурі"
+    },
+    {
+     "ru": "Рукави-буфи"
+    },
+    {
+     "ru": "Драпування"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2f25",
+     "photos": [
+      "maids_047"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_047"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "black-theatre",
+   "cat": "evening",
+   "fabric": "ball",
+   "name": {
+    "ru": "Чорна сукня зі шлейфом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Купівля",
+    "Прокат",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Обʼємна чорна сукня з прозорими рукавами і розрізом — для фотосесії й випускного."
+   },
+   "details": [
+    {
+     "ru": "Прозорі рукави"
+    },
+    {
+     "ru": "Розріз"
+    },
+    {
+     "ru": "Обʼємна спідниця"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "eve_006"
+     ]
+    }
+   ],
+   "photos": [
+    "eve_006"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-sky-tulle-midi",
+   "cat": "maids",
+   "fabric": "midi",
+   "name": {
+    "ru": "Блакитна сукня міді з фатину"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Легкий фатин, атласний ліф і довжина міді — для ніжних дружок."
+   },
+   "details": [
+    {
+     "ru": "Фатин"
+    },
+    {
+     "ru": "Довжина міді"
+    },
+    {
+     "ru": "Спущені рукави"
+    }
+   ],
+   "colors": [
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#b7d0ec",
+     "photos": [
+      "maids_009"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_009"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-peach-chiffon",
+   "cat": "maids",
+   "fabric": "aline",
+   "name": {
+    "ru": "Персикова шифонова сукня"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Струмливий шифон, легкі рукави-крильця і довжина максі."
+   },
+   "details": [
+    {
+     "ru": "Шифон"
+    },
+    {
+     "ru": "Рукави-крильця"
+    },
+    {
+     "ru": "Довжина максі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blush",
+     "name": {
+      "ru": "Пудровий"
+     },
+     "hex": "#e8cfc6",
+     "photos": [
+      "maids_013"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_013"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-emerald-satin",
+   "cat": "maids",
+   "fabric": "aline",
+   "name": {
+    "ru": "Смарагдова атласна сукня"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Глибокий смарагдовий атлас і драпований ліф без бретелей."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Драпований ліф"
+    },
+    {
+     "ru": "Довжина максі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "emerald",
+     "name": {
+      "ru": "Смарагдовий"
+     },
+     "hex": "#1f5a46",
+     "photos": [
+      "maids_014",
+      "maids_024"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_014",
+    "maids_024"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-blush-off-shoulder",
+   "cat": "maids",
+   "fabric": "aline",
+   "name": {
+    "ru": "Пудрова сукня зі спущеними плечима"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атлас ніжного пудрового відтінку і відкриті плечі."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Спущені плечі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blush",
+     "name": {
+      "ru": "Пудровий"
+     },
+     "hex": "#e8cfc6",
+     "photos": [
+      "maids_015"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_015"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-sky-satin-gloves",
+   "cat": "maids",
+   "fabric": "aline",
+   "name": {
+    "ru": "Блакитна атласна сукня на бретелях"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Ніжний блакитний атлас, виріз «сердечко» і бретелі."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Виріз «сердечко»"
+    },
+    {
+     "ru": "Бретелі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#b7d0ec",
+     "photos": [
+      "maids_022"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_022"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-emerald-drape",
+   "cat": "maids",
+   "fabric": "aline",
+   "name": {
+    "ru": "Смарагдова сукня з драпуванням"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Драпований ліф на бретелях і атласна спідниця."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Драпування"
+    },
+    {
+     "ru": "Бретелі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "emerald",
+     "name": {
+      "ru": "Смарагдовий"
+     },
+     "hex": "#1f5a46",
+     "photos": [
+      "maids_032",
+      "maids_071"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_032",
+    "maids_071"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-sky-tulle-studio",
+   "cat": "maids",
+   "fabric": "midi",
+   "name": {
+    "ru": "Блакитна сукня з фатину"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атласний ліф з драпуванням, спущені рукави з органзи і фатинова спідниця міді."
+   },
+   "details": [
+    {
+     "ru": "Фатин"
+    },
+    {
+     "ru": "Органза"
+    },
+    {
+     "ru": "Довжина міді"
+    }
+   ],
+   "colors": [
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#b7d0ec",
+     "photos": [
+      "maids_042",
+      "maids_031"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_042",
+    "maids_031"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-blush-midi-studio",
+   "cat": "maids",
+   "fabric": "midi",
+   "name": {
+    "ru": "Пудрова сукня міді"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Спущені рукави з драпуванням і щільна спідниця міді."
+   },
+   "details": [
+    {
+     "ru": "Довжина міді"
+    },
+    {
+     "ru": "Спущені рукави"
+    },
+    {
+     "ru": "Драпування"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blush",
+     "name": {
+      "ru": "Пудровий"
+     },
+     "hex": "#e8cfc6",
+     "photos": [
+      "maids_043",
+      "eve_015"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_043",
+    "eve_015"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-blush-satin-midi",
+   "cat": "maids",
+   "fabric": "midi",
+   "name": {
+    "ru": "Пудрова атласна сукня міді"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Атлас ніжного відтінку, спущені плечі і довжина міді."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Довжина міді"
+    },
+    {
+     "ru": "Спущені плечі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blush",
+     "name": {
+      "ru": "Пудровий"
+     },
+     "hex": "#e8cfc6",
+     "photos": [
+      "maids_040"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_040"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-champagne-slit",
+   "cat": "maids",
+   "fabric": "aline",
+   "name": {
+    "ru": "Атласна сукня шампань з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Гладкий атлас, тонкі бретелі і розріз."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Тонкі бретелі"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "champagne",
+     "name": {
+      "ru": "Шампань"
+     },
+     "hex": "#d9c6a5",
+     "photos": [
+      "maids_041"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_041"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-blush-hall",
+   "cat": "maids",
+   "fabric": "midi",
+   "name": {
+    "ru": "Пудрова атласна сукня"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Корсетний ліф, бретелі і атласна спідниця."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Корсетний ліф"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blush",
+     "name": {
+      "ru": "Пудровий"
+     },
+     "hex": "#e8cfc6",
+     "photos": [
+      "maids_058",
+      "maids_066"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_058",
+    "maids_066"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-lilac-slit",
+   "cat": "maids",
+   "fabric": "aline",
+   "name": {
+    "ru": "Бузкова атласна сукня з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Спущені рукави з драпуванням, атлас і розріз."
+   },
+   "details": [
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Спущені рукави"
+    },
+    {
+     "ru": "Розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "lilac",
+     "name": {
+      "ru": "Бузковий"
+     },
+     "hex": "#c9b6d6",
+     "photos": [
+      "maids_018",
+      "maids_020"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_018",
+    "maids_020"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  },
+  {
+   "slug": "maids-emerald-tulle",
+   "cat": "maids",
+   "fabric": "ball",
+   "name": {
+    "ru": "Смарагдова сукня з фатину"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Прокат",
+    "Купівля",
+    "Пошиття"
+   ],
+   "lead": {
+    "ru": "Спущені плечі та обʼємна спідниця з фатину смарагдового відтінку."
+   },
+   "details": [
+    {
+     "ru": "Фатин"
+    },
+    {
+     "ru": "Спущені плечі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "emerald",
+     "name": {
+      "ru": "Смарагдовий"
+     },
+     "hex": "#1f5a46",
+     "photos": [
+      "maids_028"
+     ]
+    }
+   ],
+   "photos": [
+    "maids_028"
+   ],
+   "source": "try_ptashky",
+   "date": "2026-06-01",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "ball": {
+   "ru": "Пишний силует"
+  },
+  "aline": {
+   "ru": "А-силует"
+  },
+  "mermaid": {
+   "ru": "Силует «рибка»"
+  },
+  "midi": {
+   "ru": "Міді та міні"
+  }
+ },
+ "cats": [
+  {
+   "id": "wedding",
+   "name": {
+    "ru": "Весільні сукні"
+   },
+   "lead": {
+    "ru": "Колекція 2027"
+   },
+   "cover": "Dc_ICbiMYT2_f3"
+  },
+  {
+   "id": "evening",
+   "name": {
+    "ru": "Вечірні та випускні"
+   },
+   "lead": {
+    "ru": "Випускний 2027"
+   },
+   "cover": "eve_043"
+  },
+  {
+   "id": "maids",
+   "name": {
+    "ru": "Сукні для дружок"
+   },
+   "lead": {
+    "ru": "Прокат у різних кольорах"
+   },
+   "cover": "maids_018"
+  }
+ ],
+ "ed": {
+  "wed_057": [
+   1320,
+   2346
+  ],
+  "wed_056": [
+   1320,
+   2346
+  ],
+  "wed_058": [
+   1320,
+   2346
+  ],
+  "eve_006": [
+   1290,
+   2293
+  ],
+  "eve_043": [
+   640,
+   1136
+  ],
+  "eve_010": [
+   640,
+   1136
+  ],
+  "maids_018": [
+   1290,
+   2293
+  ],
+  "maids_042": [
+   1290,
+   2293
+  ],
+  "maids_041": [
+   1290,
+   2293
+  ],
+  "wed_061": [
+   1320,
+   2346
+  ],
+  "wed_060": [
+   1320,
+   2346
+  ],
+  "wed_098": [
+   1320,
+   2346
+  ],
+  "wed_097": [
+   1320,
+   2346
+  ],
+  "wed_059": [
+   1320,
+   2346
+  ],
+  "wed_084": [
+   1320,
+   2346
+  ],
+  "DbvKp7_M_MQ_f8": [
+   720,
+   1280
+  ],
+  "DQHRZIfDASO_f0": [
+   720,
+   1280
+  ],
+  "DbDrCTbMm68_f6": [
+   720,
+   1280
+  ],
+  "Dc_ICbiMYT2_f6": [
+   720,
+   1280
+  ],
+  "info_014": [
+   1320,
+   2346
+  ],
+  "maids_046": [
+   1290,
+   2293
+  ],
+  "maids_053": [
+   1290,
+   2293
+  ],
+  "maids_005": [
+   1290,
+   2293
+  ]
+ }
+}
