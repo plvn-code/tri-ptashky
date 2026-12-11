@@ -11,7 +11,7 @@
   (salon day/time within opening hours or online tailoring, event date, contacts; works with an empty list) → `api/orders`
   → Telegram if configured, else text → Direct.
 - Catalogue: `scripts/catalog.py` — 82 models (51 wedding, 18 evening, 13 bridesmaids). Photos = clean reel frames (reels
-  without burnt-in captions) + story photos from highlights (`research/hl`, copied by `scripts/prep_hl.py`).
+  without burnt-in captions) + story photos from highlights (`research/hl` via `research/hlget.py`, copied by `scripts/prep_hl.py`; raw photos deleted after the build — re-scrape with `~/Desktop/_ig/ptashky_hl.js` + `scrape.js`).
   `scripts/detext.py` (caption inpainting) was tried and rejected: patches are visible → never use captioned frames.
 - Home (`src/app/[lang]/page.tsx` + `HOME` in content.ts): hero (весільні / випускний / дружки) → collections + silhouettes →
   wedding new-in → купівля/прокат/пошиття → reels (public/video) → prom rail → online tailoring → salon banner → advice.
