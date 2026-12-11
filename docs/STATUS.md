@@ -11,7 +11,7 @@
 - Reels: 4 muted loops of fittings in the salon (public/video).
 
 ## Not done yet
-- No GitHub / Vercel yet. noindex until the real domain (`NEXT_PUBLIC_ALLOW_INDEXING=true`).
+- Live 2026-12-11: https://tri-ptashky.vercel.app — Vercel on the user's OWN account (team plvn, default CLI login, not vladgogal), project tri-ptashky; GitHub https://github.com/plvn-code/tri-ptashky (public). Redeploy: `vercel deploy --prod --yes --scope plvn1` (no Git auto-deploy). noindex until the real domain (`NEXT_PUBLIC_ALLOW_INDEXING=true`).
 
 ## Questions for the client
 1. Logo — we set «ТРИ ПТАШКИ» in Playfair Display capitals. Send the logo file if there is one.

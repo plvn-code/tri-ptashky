@@ -16,6 +16,7 @@
 - Home (`src/app/[lang]/page.tsx` + `HOME` in content.ts): hero (весільні / випускний / дружки) → collections + silhouettes →
   wedding new-in → купівля/прокат/пошиття → reels (public/video) → prom rail → online tailoring → salon banner → advice.
 - Palette: white + ivory (#f8f5f0), light ivory footer; Playfair 400 caps + Gill Sans (see font notes below).
+- Live: https://tri-ptashky.vercel.app (user's own Vercel, team plvn — NOT vladgogal/ship.sh); redeploy `vercel deploy --prod --yes --scope plvn1`. GitHub plvn-code/tri-ptashky.
 - Screenshots: `node ~/Desktop/_ig/cdpshot.mjs <url> <out.png> <width> [mobile=1]`.
 - domino.ua fonts: Gill Sans Nova (paid) → system Gill Sans on Apple devices → Alegreya Sans; Playfair Display as is.
   `NEXT_PUBLIC_TYPEKIT_ID` (Adobe Fonts kit) switches on the real Gill Sans Nova.
